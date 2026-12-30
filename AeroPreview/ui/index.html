@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es-CL" data-material="solid">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; media-src 'self' file: blob:; base-uri 'none'; form-action 'none'">
+  <title>Ste-Batch Highlights · Biblioteca</title>
+  <link rel="icon" href="assets/ste-batch.ico">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="review.css">
+  <script defer src="dash.js"></script>
+  <script defer src="trim.js"></script>
+  <script defer src="review.js"></script>
+  <script defer src="browser.js"></script>
+  <script defer src="performance.js"></script>
+  <script defer src="previews.js"></script>
+  <link rel="stylesheet" href="share.css">
+  <script defer src="share.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div id="splash" role="status" aria-live="polite">
+    <img src="assets/ste-batch-horizontal.svg" alt="Ste-Batch Highlights" width="420" height="89">
+    <div>Cargando...</div>
+  </div>
+  <div id="windowBar" role="group" aria-label="Ventana" hidden>
+    <button id="winMin" aria-label="Minimizar" title="Minimizar"><i data-icon="minimize"></i></button>
+    <button id="winSize" aria-label="Maximizar" title="Maximizar"><i data-icon="maximize"></i></button>
+    <button id="winClose" aria-label="Cerrar ventana" title="Cerrar ventana"><i data-icon="close"></i></button>
+  </div>
+  <header>
+    <div class="brand">
+      <img src="assets/ste-batch-horizontal.svg" alt="Ste-Batch Highlights" width="212" height="45" draggable="false">
+    </div>
+    <nav>
+      <button data-act="home"><i data-icon="grid"></i>Biblioteca</button>
+      <button data-act="exports"><i data-icon="folder"></i>Exportados</button>
+    </nav>
+    <div id="exportActivity" hidden>
+      <img alt="" width="50" height="50">
+      <div>
+        <span id="exportLabel" role="status" aria-atomic="true"></span>
+        <div id="batchProgress" role="progressbar" aria-label="Clips procesados" aria-valuemin="0">
+          <i></i>
+        </div>
+      </div>
+    </div>
+    <div class="tools">
+      <button class="square" title="Actualizar biblioteca" aria-label="Actualizar biblioteca" data-act="refresh"><i data-icon="refresh"></i></button>
+      <button data-act="settings" class="square" aria-label="Configuración" title="Configuración"><i data-icon="gear"></i></button>
+    </div>
+  </header>
+  <div class="layout">
+    <aside class="game-panel" aria-label="Mis juegos">
+      <h2>Mis juegos <small id="count"></small></h2>
+      <label class="search"><i data-icon="search"></i><input type="search" id="search" aria-label="Buscar juego" placeholder="Buscar juego…"></label>
+      <div id="games"></div>
+
+    </aside>
+    <aside class="account-panel" aria-label="Usuarios">
+      <h2>Usuarios <small id="userCount"></small></h2>
+      <label class="search">
+        <i data-icon="search"></i>
+        <input type="search" id="userSearch" aria-label="Buscar usuario" placeholder="Buscar usuario…" autocomplete="off">
+      </label>
+      <div id="users" role="group" aria-label="Seleccionar usuario"></div>
+    </aside>
+    <main id="main" aria-live="polite"></main>
+  </div>
+  <dialog id="dialog" aria-labelledby="title"></dialog>
+  <div role="status" id="toast" hidden></div>
+</body>
+</html>

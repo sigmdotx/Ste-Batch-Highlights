@@ -1,0 +1,46 @@
+.shareCard{position:relative;min-width:0}
+.shareCard .clip{height:100%}
+.shareCard:has(:checked) .clip{border-color:var(--mint);box-shadow:0 0 0 1px var(--mint)}
+.shareCheck{position:absolute;top:9px;width:35px;height:35px;display:grid;place-items:center;
+  background:#091320df;border:1px solid #cbecff45;border-radius:10px;cursor:pointer;transition:background .18s,color .18s}
+.shareCheck{left:9px}
+.shareCheck:hover:where(html:not([data-performance]) *){background:#174448;color:var(--mint);border-color:var(--mint)}
+#lan{display:grid;gap:10px}
+.lanPanel{display:grid;grid-template-columns:205px 1fr;align-items:center;gap:20px;margin-bottom:5px}
+#lanQR{aspect-ratio:1;image-rendering:pixelated}
+.lanPanel h2{font-size:22px;margin:5px 0}
+.lanPanel small{margin-top:9px}
+#lan label{font-size:12px;color:var(--sub)}
+#lanURL{flex:1;min-width:0;padding:11px 9px;background:#091420;border:1px solid #405169;border-radius:8px;font:13px monospace}
+.lanStatus{background:#64e5c50d;border:1px solid #64e5c536;border-radius:10px;padding:13px;color:var(--mint)}
+#lanTransfer:not(:empty){display:block;margin-top:4px}
+#lanPair{display:flex;align-items:center;gap:10px;margin-top:10px}
+#lanCode{font-size:24px;letter-spacing:.14em;color:#fff;margin-right:auto}
+#dialog:has(#lan){width:min(640px,94vw);scrollbar-width:thin}
+@media(max-height:710px){
+  #dialog:has(#lan) .body{padding-block:10px}
+  #dialog:has(#lan) :is(.foot,.pair){padding-block:8px}
+  #lan{gap:6px}
+  .lanStatus{padding:9px 12px}
+}
+
+.galleryHead,.galleryBar,#clipActions{flex-wrap:wrap}
+.galleryBar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:12px 0 16px;min-height:36px}
+.galleryBar label{margin-left:auto;color:var(--sub);font-size:12px;cursor:pointer;gap:6px}
+.galleryBar input,.shareCheck input{accent-color:var(--mint);cursor:pointer;width:16px;height:16px}
+#pickedTotal{padding:4px 9px;color:var(--mint);background:var(--tint);border-radius:12px;font-size:12px}
+#clipActions button,.actionList button{gap:7px;padding:8px 10px;font-size:13px}
+#clipActions button:hover:where(html:not([data-performance]) *),.actionList button:hover:where(html:not([data-performance]) *),.clipMore:hover:where(html:not([data-performance]) *){background:#75d9ed17}
+.danger{color:#ffa7b3}
+.clipMore{position:absolute;right:10px;bottom:14px;height:34px;width:34px;border:1px solid var(--border);color:#c5d8e7;background:#142131}
+.shareCard .caption{padding-right:51px;min-height:64px}
+#exportGrid.bulk .clipMore{display:none}
+.galleryEnd{text-align:center;padding:20px 0}
+.actionList{display:grid;gap:6px;margin-top:12px}
+.actionList button{justify-content:flex-start;min-height:42px}
+#dialog:has(.actionList){width:min(380px,92vw)}
+.lanChoice{width:100%;justify-content:flex-start;gap:14px;background:#10494275;border:1px solid #6bffdf4d;color:var(--mint);padding:16px;margin-bottom:18px}
+.lanChoice:hover:where(html:not([data-performance]) *){background:#155e56a6}
+.lanChoice svg:last-child{margin-left:auto}
+.socialSites{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+#dialog:has(.socialSites) p{color:var(--sub);line-height:1.55}
