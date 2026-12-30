@@ -4,7 +4,7 @@
 
 Browse Steam Game Recording sessions and export individual highlights or batches of MP4 clips.
 
-[Download the Windows x64 beta](https://github.com/sigmdotx/Ste-Batch-Highlights/releases/tag/v0.4.11-beta.1) · [Report an issue](https://github.com/sigmdotx/Ste-Batch-Highlights/issues)
+[Download the Windows x64 beta](https://github.com/sigmdotx/Ste-Batch-Highlights/releases/tag/beta-0.4.11) · [Report an issue](https://github.com/sigmdotx/Ste-Batch-Highlights/issues)
 
 Ste-Batch Highlights is the desktop app. The TypeScript backend retains its original npm package name, `steam_highlight_extractor`.
 
